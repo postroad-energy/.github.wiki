@@ -23,9 +23,9 @@ Private data repositories shall use the following text header in `README.md`:
 ~~~
 # **PRIVATE DATA WARNING**
 
-This repository contains *private data* owned by <ORGANIZATION>. Read access is restricted to authorized 
-users who are members of the `<REPOSITORY>-reader` team.  By joining this team you are agreeing to the terms
-and conditions of the [<AGREEMENT>](URL).  Please contact <NAME> (<EMAIL>) for more information.
+This repository contains *private data* owned by ORGANIZATION. Read access is restricted to authorized 
+users who are members of the `REPOSITORY-reader` team.  By joining this team you are agreeing to the terms
+and conditions of the [AGREEMENT](PDFURL).  Please contact OWNERID for more information.
 
 ---
 ~~~
