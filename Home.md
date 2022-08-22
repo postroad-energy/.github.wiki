@@ -8,6 +8,6 @@ Welcome to the TESS Version 2 Contribution Guide.
 
 # Repository Guide
   * [[Naming Conventions]]
-  * [[Branch rules]]
+  * [[Branch and tag rules]]
   * [[Release rules]]
   * [[Automation]]
