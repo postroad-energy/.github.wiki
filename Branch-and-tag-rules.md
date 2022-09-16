@@ -1,6 +1,6 @@
 All repositories shall use the following branch naming convention:
 
-* `master` is used for the current release version. Only `develop` may be merged to `master` using a rebase merge.
+* `main` is used for the current release version. Only `develop` may be merged to `main ` using a rebase merge.
 * `develop` is used for the current develop version. Only `develop-*` branches may merged to `develop` using a squash merge.
 * `develop-*` is used for all merges from developer forks.
 
